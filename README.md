@@ -22,6 +22,7 @@ If you find this repository helpful, please consider Stars ⭐ or Sharing ⬆️
 
 ## 📌 News
 
+- [EmbodiedCN 具身中国](https://embodiedcn.com/) - 收录 628 款人形机器人型号、250 家厂商与 826 项配置的可溯源中文目录与参数对比平台（另提供 [法语版 Entropy Robot](https://entropyrobot.com/) 与 [西语版 LookForBot](https://lookforbot.com/)）。
 - **2026.4**: 全面更新 VLM（新增 SigLIP/SigLIP2、Qwen2.5-VL、Qwen3-VL、InternVL3、Molmo、Emu3 等），新增世界模型与具身 AI 专题，补全训练数据集与评估 Benchmark。
 - **2026.4**: Major update — added SigLIP/SigLIP2, Qwen2.5-VL, Qwen3-VL, InternVL3, Molmo, Emu3 to VLMs; launched World Models and Embodied AI collections with full datasets and benchmarks.
 
