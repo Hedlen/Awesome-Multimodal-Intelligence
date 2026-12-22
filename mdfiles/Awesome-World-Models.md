@@ -110,6 +110,7 @@ If you find this repository helpful, please consider Stars ⭐ or Sharing ⬆️
 | GameNGen | - | [arXiv](https://arxiv.org/abs/2408.14837) | [Project](https://gamengen.github.io/) | - | Google | Neural game engine running DOOM in real-time; diffusion model as interactive world simulator. |
 | DIAMOND | - | [NeurIPS2024](https://arxiv.org/abs/2405.12399) | [Project](https://diamond-wm.github.io/) | [Code](https://github.com/eloialonso/diamond) | Geneva | Diffusion for World Modeling; uses diffusion models as world models for RL; SoTA on Atari 100K. |
 | iVideoGPT | - | [arXiv](https://arxiv.org/abs/2405.15223) | - | [Code](https://github.com/thuml/iVideoGPT) | Tsinghua | Interactive VideoGPT; autoregressive world model supporting action-conditioned video prediction for robot learning. |
+| Ψ-0.6 | - | [arXiv](https://arxiv.org/abs/2610.32177) | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) | [GitHub](https://github.com/neuroailab/psi-0.6) | Stanford | A single model learns when to use words, depth, motion, camera pose or imagined views as intermediate steps in spatial reasoning. |
 
 ### Training Datasets
 | Title | Scale | Paper page | Project page | Data | Affiliation | Description |
